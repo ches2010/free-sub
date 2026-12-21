@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/ches2010/v2ray-sub-aggregator/main/sub.txt
 <!-- STATUS:BEGIN -->
 **节点数量**: 498
 
-**更新时间（北京时间）**: 2026-12-21 22:56:04
+**更新时间（北京时间）**: 2026-12-21 23:01:26
 
 | 来源 | 状态 | 节点数 |
 |---|---|---|
