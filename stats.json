@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-21 22:56:04",
+  "timezone": "Asia/Shanghai",
+  "node_count": 498,
+  "raw_total": 595,
+  "sources": [
+    {
+      "name": "peasoft/NoMoreWalls",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+      "date": null,
+      "nodes": 377
+    },
+    {
+      "name": "free-nodes/v2rayfree",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
+      "date": null,
+      "nodes": 61
+    },
+    {
+      "name": "zhuhaiuk/free-nodes",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
+      "date": null,
+      "nodes": 4
+    },
+    {
+      "name": "absslk",
+      "status": "failed",
+      "url": "https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d",
+      "date": null,
+      "nodes": 0
+    },
+    {
+      "name": "snakem982/proxypool",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
+      "date": null,
+      "nodes": 64
+    },
+    {
+      "name": "ripaojiedian/freenode",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
+      "date": null,
+      "nodes": 28
+    },
+    {
+      "name": "Pawdroid/Free-servers",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+      "date": null,
+      "nodes": 9
+    },
+    {
+      "name": "clashgithub",
+      "status": "ok",
+      "url": "https://clashgithub.com/wp-content/uploads/rss/20261221.txt",
+      "date": "2026-12-21",
+      "nodes": 1
+    },
+    {
+      "name": "v2rayshare",
+      "status": "failed",
+      "url": "https://static.v2rayshare.net/{ym}-{ymd}.txt",
+      "date": null,
+      "nodes": 0
+    },
+    {
+      "name": "wanzhuanmi",
+      "status": "ok",
+      "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261221.txt",
+      "date": "2026-12-21",
+      "nodes": 51
+    }
+  ]
+}
