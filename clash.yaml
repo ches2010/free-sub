@@ -3172,6 +3172,28 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- type: vmess
+  server: 202.50.253.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  name: 新西兰 V2CROSS.COM
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  server: 178.93.212.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  name: 乌克兰+V2CROSS.COM
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: vless
   server: 170.62.194.104
   port: 443
@@ -3185,43 +3207,8 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
-- type: vmess
-  server: 202.50.253.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  name: 新西兰 V2CROSS.COM
-  tls: true
-  servername: xmfhlpy.com
-- type: hysteria2
-  server: 129.153.220.80
-  port: 443
-  password: a1af96a453698e684a4837a5112cb1b2
-  name: '美国+V2CROSS.COM #2'
-  sni: www.bing.com
-  skip-cert-verify: true
-- type: ss
-  server: 151.242.31.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 伊朗+V2CROSS.COM
 - type: vless
   server: 178.93.212.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  name: 乌克兰+V2CROSS.COM
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vless
-  server: 178.93.212.133
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
@@ -3233,6 +3220,19 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- type: ss
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 伊朗+V2CROSS.COM
+- type: hysteria2
+  server: 129.153.220.80
+  port: 443
+  password: a1af96a453698e684a4837a5112cb1b2
+  name: '美国+V2CROSS.COM #2'
+  sni: www.bing.com
+  skip-cert-verify: true
 - type: vless
   server: 170.62.194.101
   port: 443
@@ -3246,12 +3246,6 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
-- type: ss
-  server: 151.242.31.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '伊朗+V2CROSS.COM #2'
 - type: vless
   server: 170.62.194.101
   port: 443
@@ -3265,6 +3259,12 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
+- type: ss
+  server: 151.242.31.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '伊朗+V2CROSS.COM #2'
 - type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
@@ -3940,15 +3940,15 @@ proxy-groups:
   - 🇭🇰 香港2|@ripaojiedian
   - 🇰🇷 韩国|@ripaojiedian
   - 🇸🇬 新加坡4|@ripaojiedian
-  - 美国+V2CROSS.COM
   - 新西兰 V2CROSS.COM
-  - '美国+V2CROSS.COM #2'
-  - 伊朗+V2CROSS.COM
   - 乌克兰+V2CROSS.COM
+  - 美国+V2CROSS.COM
   - '乌克兰+V2CROSS.COM #2'
+  - 伊朗+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
   - '美国+V2CROSS.COM #3'
-  - '伊朗+V2CROSS.COM #2'
   - '美国+V2CROSS.COM #4'
+  - '伊朗+V2CROSS.COM #2'
   - 8元老牌专线机场：cczzuu.top
   - 台湾_彰化县_01
   - 香港_屯门区_01
