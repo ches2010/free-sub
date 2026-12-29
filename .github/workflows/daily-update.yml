@@ -8,6 +8,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -38,3 +44,30 @@ jobs:
             git commit -m "chore: auto-update subscription ($(date -u '+%Y-%m-%d %H:%M') UTC)"
             git push
           fi
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p public
+          cp -f sub.txt nodes.txt clash.yaml stats.json README.md .nojekyll public/ 2>/dev/null || true
+          ls -la public
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
