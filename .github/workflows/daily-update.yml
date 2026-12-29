@@ -9,11 +9,6 @@ on:
 permissions:
   contents: write
   pages: write
-  id-token: write
-
-concurrency:
-  group: pages-deploy
-  cancel-in-progress: false
 
 jobs:
   update:
@@ -45,29 +40,6 @@ jobs:
             git push
           fi
 
-      - name: Prepare Pages artifact
+      - name: Request GitHub Pages rebuild
         run: |
-          mkdir -p public
-          cp -f sub.txt nodes.txt clash.yaml stats.json README.md .nojekyll public/ 2>/dev/null || true
-          ls -la public
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-
-  deploy:
-    needs: update
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          curl -sS -X POST             -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}"             -H "Accept: application/vnd.github+json"             -H "X-GitHub-Api-Version: 2022-11-28"             -H "User-Agent: github-actions"             "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
