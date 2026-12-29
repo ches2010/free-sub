@@ -72,38 +72,38 @@ GitHub Actions 每天 **北京时间 08:00** 自动运行一次并提交更新�
 ## 📊 当前状态
 
 <!-- STATUS:BEGIN -->
-**v2ray 节点数量**: 544
+**v2ray 节点数量**: 530
 
-**Clash Meta 节点数量**: 454
+**Clash Meta 节点数量**: 458
 
-**更新时间（北京时间）**: 2026-12-28 11:42:47
+**更新时间（北京时间）**: 2026-12-29 13:07:37
 
 ### v2ray 订阅源
 | 来源 | 状态 | 节点数 |
 |---|---|---|
-| peasoft/NoMoreWalls | ✅ | 392 |
+| peasoft/NoMoreWalls | ✅ | 333 |
 | free-nodes/v2rayfree | ✅ | 61 |
-| zhuhaiuk/free-nodes | ✅ | 6 |
+| zhuhaiuk/free-nodes | ✅ | 10 |
 | absslk | ❌ | 0 |
-| snakem982/proxypool | ✅ | 50 |
-| ripaojiedian/freenode | ✅ | 23 |
-| Pawdroid/Free-servers | ✅ | 20 |
+| snakem982/proxypool | ✅ | 53 |
+| ripaojiedian/freenode | ✅ | 29 |
+| Pawdroid/Free-servers | ✅ | 14 |
 | clashgithub | ✅ | 1 |
 | v2rayshare | ❌ | 0 |
-| wanzhuanmi | ✅ | 49 |
+| wanzhuanmi | ✅ | 62 |
 
 ### Clash Meta 订阅源
 | 来源 | 状态 | 节点数 |
 |---|---|---|
-| peasoft/NoMoreWalls (meta) | ✅ | 355 |
-| zhuhaiuk/free-nodes | ✅ | 6 |
+| peasoft/NoMoreWalls (meta) | ✅ | 305 |
+| zhuhaiuk/free-nodes | ✅ | 10 |
 | absslk | ❌ | 0 |
-| snakem982/proxypool | ✅ | 64 |
-| ripaojiedian/freenode | ✅ | 23 |
-| Pawdroid/Free-servers | ✅ | 19 |
+| snakem982/proxypool | ✅ | 62 |
+| ripaojiedian/freenode | ✅ | 29 |
+| Pawdroid/Free-servers | ✅ | 14 |
 | clashgithub | ⚠️ | 0 |
 | v2rayshare | ❌ | 0 |
-| wanzhuanmi | ✅ | 46 |
+| wanzhuanmi | ✅ | 54 |
 <!-- STATUS:END -->
 
 ## 🛠 本地运行

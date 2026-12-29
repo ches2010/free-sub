@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28 11:42:47",
+  "generated_at": "2026-12-29 13:07:37",
   "timezone": "Asia/Shanghai",
   "v2ray": {
-    "raw_total": 602,
-    "node_count": 544,
+    "raw_total": 563,
+    "node_count": 530,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
         "date": null,
-        "nodes": 392
+        "nodes": 333
       },
       {
         "name": "free-nodes/v2rayfree",
@@ -24,7 +24,7 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
         "date": null,
-        "nodes": 6
+        "nodes": 10
       },
       {
         "name": "absslk",
@@ -38,27 +38,27 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
         "date": null,
-        "nodes": 50
+        "nodes": 53
       },
       {
         "name": "ripaojiedian/freenode",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
         "date": null,
-        "nodes": 23
+        "nodes": 29
       },
       {
         "name": "Pawdroid/Free-servers",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 20
+        "nodes": 14
       },
       {
         "name": "clashgithub",
         "status": "ok",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261228.txt",
-        "date": "2026-12-28",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261229.txt",
+        "date": "2026-12-29",
         "nodes": 1
       },
       {
@@ -71,28 +71,28 @@
       {
         "name": "wanzhuanmi",
         "status": "ok",
-        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261228.txt",
-        "date": "2026-12-28",
-        "nodes": 49
+        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261229.txt",
+        "date": "2026-12-29",
+        "nodes": 62
       }
     ]
   },
   "clash": {
-    "node_count": 454,
+    "node_count": 458,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls (meta)",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
         "date": null,
-        "nodes": 355
+        "nodes": 305
       },
       {
         "name": "zhuhaiuk/free-nodes",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
         "date": null,
-        "nodes": 6
+        "nodes": 10
       },
       {
         "name": "absslk",
@@ -106,27 +106,27 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
         "date": null,
-        "nodes": 64
+        "nodes": 62
       },
       {
         "name": "ripaojiedian/freenode",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
         "date": null,
-        "nodes": 23
+        "nodes": 29
       },
       {
         "name": "Pawdroid/Free-servers",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 19
+        "nodes": 14
       },
       {
         "name": "clashgithub",
         "status": "empty",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261228.yml",
-        "date": "2026-12-28",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261229.yml",
+        "date": "2026-12-29",
         "nodes": 0
       },
       {
@@ -139,9 +139,9 @@
       {
         "name": "wanzhuanmi",
         "status": "ok",
-        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261228.txt",
-        "date": "2026-12-28",
-        "nodes": 46
+        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261229.txt",
+        "date": "2026-12-29",
+        "nodes": 54
       }
     ]
   }
