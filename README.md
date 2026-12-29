@@ -7,18 +7,20 @@
 ### V2Ray（v2rayN / v2rayNG / Shadowrocket 等）
 
 ```
-https://raw.githubusercontent.com/ches2010/free-sub/main/sub.txt
+https://ches2010.github.io/free-sub/sub.txt
 ```
 
 ### Clash Meta / Mihomo（Clash Verge Rev、Clash Meta for Android 等）
 
 ```
-https://raw.githubusercontent.com/ches2010/free-sub/main/clash.yaml
+https://ches2010.github.io/free-sub/clash.yaml
 ```
 
 - `sub.txt`：base64 编码的 v2ray 系聚合订阅（vmess / vless / ss / trojan / hysteria2 / anytls 等链接）
 - `clash.yaml`：Clash Meta 聚合配置，含 `proxies`、`proxy-groups`（PROXY 手动选择 + 自动选择 url-test）与基础规则
 - `nodes.txt`：v2ray 节点明文列表（一行一个链接，便于查看）
+
+> 以上为 GitHub Pages 地址。Pages 每次自动更新后约 1 分钟生效；若个别客户端尚未刷新，可稍后重试或改用 raw 备用地址。
 
 ## 📖 使用方法
 
@@ -34,7 +36,7 @@ https://raw.githubusercontent.com/ches2010/free-sub/main/clash.yaml
 
 ## ⏰ 更新频率
 
-GitHub Actions 每天 **北京时间 08:00** 自动运行一次并提交更新；也可在 Actions 页面手动触发（Run workflow）。
+GitHub Actions 每天 **北京时间 08:00** 自动运行一次并提交更新（同时触发 Pages 重新发布）；也可在 Actions 页面手动触发（Run workflow）。
 
 ## 📡 订阅源
 
@@ -72,38 +74,7 @@ GitHub Actions 每天 **北京时间 08:00** 自动运行一次并提交更新�
 ## 📊 当前状态
 
 <!-- STATUS:BEGIN -->
-**v2ray 节点数量**: 530
-
-**Clash Meta 节点数量**: 458
-
-**更新时间（北京时间）**: 2026-12-29 13:07:37
-
-### v2ray 订阅源
-| 来源 | 状态 | 节点数 |
-|---|---|---|
-| peasoft/NoMoreWalls | ✅ | 333 |
-| free-nodes/v2rayfree | ✅ | 61 |
-| zhuhaiuk/free-nodes | ✅ | 10 |
-| absslk | ❌ | 0 |
-| snakem982/proxypool | ✅ | 53 |
-| ripaojiedian/freenode | ✅ | 29 |
-| Pawdroid/Free-servers | ✅ | 14 |
-| clashgithub | ✅ | 1 |
-| v2rayshare | ❌ | 0 |
-| wanzhuanmi | ✅ | 62 |
-
-### Clash Meta 订阅源
-| 来源 | 状态 | 节点数 |
-|---|---|---|
-| peasoft/NoMoreWalls (meta) | ✅ | 305 |
-| zhuhaiuk/free-nodes | ✅ | 10 |
-| absslk | ❌ | 0 |
-| snakem982/proxypool | ✅ | 62 |
-| ripaojiedian/freenode | ✅ | 29 |
-| Pawdroid/Free-servers | ✅ | 14 |
-| clashgithub | ⚠️ | 0 |
-| v2rayshare | ❌ | 0 |
-| wanzhuanmi | ✅ | 54 |
+（页面切换至 Pages 后，由每日自动任务填充最新节点数量与各源状态）
 <!-- STATUS:END -->
 
 ## 🛠 本地运行
