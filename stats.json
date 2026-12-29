@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29 13:07:37",
+  "generated_at": "2026-12-30 02:57:57",
   "timezone": "Asia/Shanghai",
   "v2ray": {
-    "raw_total": 563,
-    "node_count": 530,
+    "raw_total": 564,
+    "node_count": 524,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
         "date": null,
-        "nodes": 333
+        "nodes": 356
       },
       {
         "name": "free-nodes/v2rayfree",
@@ -38,7 +38,7 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
         "date": null,
-        "nodes": 53
+        "nodes": 52
       },
       {
         "name": "ripaojiedian/freenode",
@@ -52,13 +52,13 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 14
+        "nodes": 3
       },
       {
         "name": "clashgithub",
         "status": "ok",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261229.txt",
-        "date": "2026-12-29",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261230.txt",
+        "date": "2026-12-30",
         "nodes": 1
       },
       {
@@ -73,26 +73,26 @@
         "status": "ok",
         "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261229.txt",
         "date": "2026-12-29",
-        "nodes": 62
+        "nodes": 52
       }
     ]
   },
   "clash": {
-    "node_count": 458,
+    "node_count": 412,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls (meta)",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
         "date": null,
-        "nodes": 305
+        "nodes": 301
       },
       {
         "name": "zhuhaiuk/free-nodes",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
         "date": null,
-        "nodes": 10
+        "nodes": 8
       },
       {
         "name": "absslk",
@@ -106,7 +106,7 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
         "date": null,
-        "nodes": 62
+        "nodes": 64
       },
       {
         "name": "ripaojiedian/freenode",
@@ -120,13 +120,13 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 14
+        "nodes": 3
       },
       {
         "name": "clashgithub",
         "status": "empty",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261229.yml",
-        "date": "2026-12-29",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261230.yml",
+        "date": "2026-12-30",
         "nodes": 0
       },
       {
@@ -141,7 +141,7 @@
         "status": "ok",
         "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261229.txt",
         "date": "2026-12-29",
-        "nodes": 54
+        "nodes": 46
       }
     ]
   }

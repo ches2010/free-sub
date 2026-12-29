@@ -74,7 +74,38 @@ GitHub Actions 每天 **北京时间 08:00** 自动运行一次并提交更新�
 ## 📊 当前状态
 
 <!-- STATUS:BEGIN -->
-（页面切换至 Pages 后，由每日自动任务填充最新节点数量与各源状态）
+**v2ray 节点数量**: 524
+
+**Clash Meta 节点数量**: 412
+
+**更新时间（北京时间）**: 2026-12-30 02:57:57
+
+### v2ray 订阅源
+| 来源 | 状态 | 节点数 |
+|---|---|---|
+| peasoft/NoMoreWalls | ✅ | 356 |
+| free-nodes/v2rayfree | ✅ | 61 |
+| zhuhaiuk/free-nodes | ✅ | 10 |
+| absslk | ❌ | 0 |
+| snakem982/proxypool | ✅ | 52 |
+| ripaojiedian/freenode | ✅ | 29 |
+| Pawdroid/Free-servers | ✅ | 3 |
+| clashgithub | ✅ | 1 |
+| v2rayshare | ❌ | 0 |
+| wanzhuanmi | ✅ | 52 |
+
+### Clash Meta 订阅源
+| 来源 | 状态 | 节点数 |
+|---|---|---|
+| peasoft/NoMoreWalls (meta) | ✅ | 301 |
+| zhuhaiuk/free-nodes | ✅ | 8 |
+| absslk | ❌ | 0 |
+| snakem982/proxypool | ✅ | 64 |
+| ripaojiedian/freenode | ✅ | 29 |
+| Pawdroid/Free-servers | ✅ | 3 |
+| clashgithub | ⚠️ | 0 |
+| v2rayshare | ❌ | 0 |
+| wanzhuanmi | ✅ | 46 |
 <!-- STATUS:END -->
 
 ## 🛠 本地运行
