@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-30 11:57:45",
+  "generated_at": "2026-12-31 12:05:51",
   "timezone": "Asia/Shanghai",
   "v2ray": {
-    "raw_total": 563,
-    "node_count": 529,
+    "raw_total": 488,
+    "node_count": 460,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
         "date": null,
-        "nodes": 366
+        "nodes": 335
       },
       {
         "name": "free-nodes/v2rayfree",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
         "date": null,
-        "nodes": 61
+        "nodes": 20
       },
       {
         "name": "zhuhaiuk/free-nodes",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
         "date": null,
-        "nodes": 7
+        "nodes": 3
       },
       {
         "name": "absslk",
@@ -38,27 +38,27 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
         "date": null,
-        "nodes": 52
+        "nodes": 50
       },
       {
         "name": "ripaojiedian/freenode",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
         "date": null,
-        "nodes": 18
+        "nodes": 22
       },
       {
         "name": "Pawdroid/Free-servers",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 11
+        "nodes": 8
       },
       {
         "name": "clashgithub",
         "status": "ok",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261230.txt",
-        "date": "2026-12-30",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261231.txt",
+        "date": "2026-12-31",
         "nodes": 1
       },
       {
@@ -71,28 +71,28 @@
       {
         "name": "wanzhuanmi",
         "status": "ok",
-        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261230.txt",
-        "date": "2026-12-30",
-        "nodes": 47
+        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261231.txt",
+        "date": "2026-12-31",
+        "nodes": 49
       }
     ]
   },
   "clash": {
-    "node_count": 442,
+    "node_count": 387,
     "sources": [
       {
         "name": "peasoft/NoMoreWalls (meta)",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
         "date": null,
-        "nodes": 317
+        "nodes": 283
       },
       {
         "name": "zhuhaiuk/free-nodes",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
         "date": null,
-        "nodes": 6
+        "nodes": 7
       },
       {
         "name": "absslk",
@@ -113,20 +113,20 @@
         "status": "ok",
         "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
         "date": null,
-        "nodes": 29
+        "nodes": 22
       },
       {
         "name": "Pawdroid/Free-servers",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
         "date": null,
-        "nodes": 11
+        "nodes": 8
       },
       {
         "name": "clashgithub",
         "status": "empty",
-        "url": "https://clashgithub.com/wp-content/uploads/rss/20261230.yml",
-        "date": "2026-12-30",
+        "url": "https://clashgithub.com/wp-content/uploads/rss/20261231.yml",
+        "date": "2026-12-31",
         "nodes": 0
       },
       {
@@ -139,9 +139,9 @@
       {
         "name": "wanzhuanmi",
         "status": "ok",
-        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261230.txt",
-        "date": "2026-12-30",
-        "nodes": 39
+        "url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261231.txt",
+        "date": "2026-12-31",
+        "nodes": 46
       }
     ]
   }
